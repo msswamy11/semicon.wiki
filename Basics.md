@@ -7,3 +7,8 @@ Minimum voltage required to break potential barrier called forward bias voltage.
 **Diode Reverse bias**:
 
 
+**Transistor:**
+
+**FET:**
+
+**MOSFET:**
